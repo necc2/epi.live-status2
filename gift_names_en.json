@@ -889,7 +889,11 @@
     "New Year Miracle": "",
     "Aqua Spark Stage": "",
     "Rookie King": "",
-    "Fighting": ""
+    "Fighting": "",
+    "Party Boat": "",
+    "Ferris Fireworks": "",
+    "Red Carpet": "",
+    "Anniversary Cake": ""
   },
   "_note": "This file will be populated from the TikTok gift catalog by the monitor. Leave unknown Japanese translations as empty strings."
 }
